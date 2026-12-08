@@ -1,0 +1,58 @@
+{
+ "record": "https://zenodo.org/records/2654485",
+ "downloaded_utc": "2026-12-07 14:03:43",
+ "title": "Indoor Object Detection Dataset",
+ "version": null,
+ "license": "cc-by-4.0",
+ "file": "Indoor Object Detection Dataset.zip",
+ "size_bytes": 411009245,
+ "md5_published": "a6c008910749bc9392df6a3f049de29a",
+ "url": "https://zenodo.org/api/records/2654485/files/Indoor%20Object%20Detection%20Dataset.zip/content",
+ "checksum_source": "Zenodo API",
+ "download_seconds": 140.5,
+ "md5_downloaded": "a6c008910749bc9392df6a3f049de29a",
+ "size_downloaded": 411009245,
+ "verified_against_zenodo": true,
+ "annotation_sha256": {
+  "annotation_s1.xml": "cc3616644dfee290a3ca3d1ab7e8d1d9a5289f4e11cdbf3775ac846baab1fda3",
+  "annotation_s2.xml": "bae4446891edc2b0b6fd926f7c77fa7bbed0b7bf30c2418c61fff2940a2d3ac1",
+  "annotation_s3.xml": "1f2b183b907499c153b7b2bb042d938fd716fc07b3d7acd63798684777cd5e55",
+  "annotation_s4.xml": "01cd85fabc1fdbf94a8d6b8217485b5790e9267e82cbbdb80cb46135b2922ffb",
+  "annotation_s5.xml": "d175e73cda5b3245f3544cc0baa44142e2cf88ba8df0abdf5f5e89b6dc557333",
+  "annotation_s6.xml": "bb3182eac5b2277cdd1143be8d4a743aa7680c2b50a36ec74af6edd31b39f452"
+ },
+ "per_sequence": {
+  "sequence_1": {
+   "frames": 148,
+   "boxes": 241,
+   "jpgs_on_disk": 148
+  },
+  "sequence_2": {
+   "frames": 217,
+   "boxes": 346,
+   "jpgs_on_disk": 217
+  },
+  "sequence_3": {
+   "frames": 1154,
+   "boxes": 2685,
+   "jpgs_on_disk": 1154
+  },
+  "sequence_4": {
+   "frames": 278,
+   "boxes": 438,
+   "jpgs_on_disk": 278
+  },
+  "sequence_5": {
+   "frames": 229,
+   "boxes": 466,
+   "jpgs_on_disk": 229
+  },
+  "sequence_6": {
+   "frames": 187,
+   "boxes": 419,
+   "jpgs_on_disk": 187
+  }
+ },
+ "frames": 2213,
+ "boxes": 4595
+}

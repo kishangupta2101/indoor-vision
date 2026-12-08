@@ -1,0 +1,428 @@
+{
+ "task": "TUT Indoor Object Detection, stratified 80/10/10 split (seed 42), all classes in every split",
+ "model": "yolo12s.pt",
+ "imgsz": 960,
+ "epochs_run": 120,
+ "best_epoch": 118,
+ "batch": 16,
+ "oversample": 3,
+ "train_hours": 2.513000000000011,
+ "gpu": "Tesla T4",
+ "gpus": 2,
+ "provenance": {
+  "record": "https://zenodo.org/records/2654485",
+  "downloaded_utc": "2026-12-07 14:03:43",
+  "title": "Indoor Object Detection Dataset",
+  "version": null,
+  "license": "cc-by-4.0",
+  "file": "Indoor Object Detection Dataset.zip",
+  "size_bytes": 411009245,
+  "md5_published": "a6c008910749bc9392df6a3f049de29a",
+  "url": "https://zenodo.org/api/records/2654485/files/Indoor%20Object%20Detection%20Dataset.zip/content",
+  "checksum_source": "Zenodo API",
+  "download_seconds": 140.5,
+  "md5_downloaded": "a6c008910749bc9392df6a3f049de29a",
+  "size_downloaded": 411009245,
+  "verified_against_zenodo": true,
+  "annotation_sha256": {
+   "annotation_s1.xml": "cc3616644dfee290a3ca3d1ab7e8d1d9a5289f4e11cdbf3775ac846baab1fda3",
+   "annotation_s2.xml": "bae4446891edc2b0b6fd926f7c77fa7bbed0b7bf30c2418c61fff2940a2d3ac1",
+   "annotation_s3.xml": "1f2b183b907499c153b7b2bb042d938fd716fc07b3d7acd63798684777cd5e55",
+   "annotation_s4.xml": "01cd85fabc1fdbf94a8d6b8217485b5790e9267e82cbbdb80cb46135b2922ffb",
+   "annotation_s5.xml": "d175e73cda5b3245f3544cc0baa44142e2cf88ba8df0abdf5f5e89b6dc557333",
+   "annotation_s6.xml": "bb3182eac5b2277cdd1143be8d4a743aa7680c2b50a36ec74af6edd31b39f452"
+  },
+  "per_sequence": {
+   "sequence_1": {
+    "frames": 148,
+    "boxes": 241,
+    "jpgs_on_disk": 148
+   },
+   "sequence_2": {
+    "frames": 217,
+    "boxes": 346,
+    "jpgs_on_disk": 217
+   },
+   "sequence_3": {
+    "frames": 1154,
+    "boxes": 2685,
+    "jpgs_on_disk": 1154
+   },
+   "sequence_4": {
+    "frames": 278,
+    "boxes": 438,
+    "jpgs_on_disk": 278
+   },
+   "sequence_5": {
+    "frames": 229,
+    "boxes": 466,
+    "jpgs_on_disk": 229
+   },
+   "sequence_6": {
+    "frames": 187,
+    "boxes": 419,
+    "jpgs_on_disk": 187
+   }
+  },
+  "frames": 2213,
+  "boxes": 4595
+ },
+ "resolution_comparison": {
+  "yolov12s_960": {
+   "imgsz": 960,
+   "val_mAP50": 0.9688,
+   "val_mAP50_95": 0.8492,
+   "ms_per_image": 24.5277,
+   "fps": 40.7703
+  },
+  "yolov12s_1280": {
+   "imgsz": 1280,
+   "val_mAP50": 0.9684,
+   "val_mAP50_95": 0.8415,
+   "ms_per_image": 23.0605,
+   "fps": 43.3642
+  }
+ },
+ "scaling": {
+  "yolov12s_960": {
+   "imgsz": 960.0,
+   "gpus": 2.0,
+   "total_batch": 16.0,
+   "epochs": 120.0,
+   "best_epoch": 118.0,
+   "best_val_mAP50_95": 0.85,
+   "min_per_epoch": 1.257,
+   "train_hours": 2.513,
+   "speed-up vs 1\u00d7T4": 2.037
+  },
+  "yolov12s_1280": {
+   "imgsz": 1280.0,
+   "gpus": 2.0,
+   "total_batch": 8.0,
+   "epochs": 120.0,
+   "best_epoch": 113.0,
+   "best_val_mAP50_95": 0.843,
+   "min_per_epoch": 2.964,
+   "train_hours": 5.927,
+   "speed-up vs 1\u00d7T4": 0.864
+  },
+  "colab_1xT4_960 (reference)": {
+   "imgsz": 960.0,
+   "gpus": 1.0,
+   "total_batch": 8.0,
+   "epochs": NaN,
+   "best_epoch": NaN,
+   "best_val_mAP50_95": NaN,
+   "min_per_epoch": 2.56,
+   "train_hours": NaN,
+   "speed-up vs 1\u00d7T4": 1.0
+  }
+ },
+ "val": {
+  "all (whole set)": {
+   "images": 222.0,
+   "instances": 442.0,
+   "P": 0.9785960692392387,
+   "R": 0.9337572086519665,
+   "mAP50": 0.9687953870657046,
+   "mAP50_95": 0.8491596899346595,
+   "mAP50_95 95% CI": "0.804\u20130.884"
+  },
+  "chair": {
+   "images": 85.0,
+   "instances": 165.0,
+   "P": 0.9792450417927079,
+   "R": 0.8578514598621036,
+   "mAP50": 0.9800781362192849,
+   "mAP50_95": 0.8280143511320247,
+   "mAP50_95 95% CI": "0.782\u20130.871"
+  },
+  "clock": {
+   "images": 28.0,
+   "instances": 28.0,
+   "P": 0.9607784478409751,
+   "R": 0.9642857142857143,
+   "mAP50": 0.995945308816596,
+   "mAP50_95": 0.8903259757132792,
+   "mAP50_95 95% CI": "0.842\u20130.933"
+  },
+  "exit": {
+   "images": 50.0,
+   "instances": 52.0,
+   "P": 0.988329056614722,
+   "R": 0.9230769230769231,
+   "mAP50": 0.9592383853769992,
+   "mAP50_95": 0.8292301630509658,
+   "mAP50_95 95% CI": "0.770\u20130.881"
+  },
+  "fireextinguisher": {
+   "images": 82.0,
+   "instances": 159.0,
+   "P": 0.9935494686858369,
+   "R": 0.9687179422863932,
+   "mAP50": 0.9991524137005168,
+   "mAP50_95": 0.8555868150224579,
+   "mAP50_95 95% CI": "0.831\u20130.877"
+  },
+  "printer": {
+   "images": 8.0,
+   "instances": 8.0,
+   "P": 0.9806243331231975,
+   "R": 0.875,
+   "mAP50": 0.8712871287128713,
+   "mAP50_95": 0.8123762376237625,
+   "mAP50_95 95% CI": "0.548\u20130.995"
+  },
+  "screen": {
+   "images": 10.0,
+   "instances": 11.0,
+   "P": 0.9683765059322368,
+   "R": 1.0,
+   "mAP50": 1.0,
+   "mAP50_95": 0.8843898675581844,
+   "mAP50_95 95% CI": "0.803\u20130.962"
+  },
+  "trashbin": {
+   "images": 17.0,
+   "instances": 19.0,
+   "P": 0.9792696306849943,
+   "R": 0.9473684210526315,
+   "mAP50": 0.9758663366336634,
+   "mAP50_95": 0.8441944194419442,
+   "mAP50_95 95% CI": "0.735\u20130.948"
+  }
+ },
+ "test": {
+  "all (whole set)": {
+   "images": 221.0,
+   "instances": 461.0,
+   "P": 0.9573069833304358,
+   "R": 0.9704957394714092,
+   "mAP50": 0.9922474405125575,
+   "mAP50_95": 0.854626339636328,
+   "mAP50_95 95% CI": "0.831\u20130.878"
+  },
+  "chair": {
+   "images": 85.0,
+   "instances": 165.0,
+   "P": 0.9500805867775689,
+   "R": 0.9227847843864966,
+   "mAP50": 0.9532849782554047,
+   "mAP50_95": 0.8542636941655927,
+   "mAP50_95 95% CI": "0.790\u20130.899"
+  },
+  "clock": {
+   "images": 28.0,
+   "instances": 28.0,
+   "P": 0.9400306526383705,
+   "R": 1.0,
+   "mAP50": 1.0,
+   "mAP50_95": 0.8867104595074894,
+   "mAP50_95 95% CI": "0.833\u20130.928"
+  },
+  "exit": {
+   "images": 51.0,
+   "instances": 54.0,
+   "P": 0.9634132401649113,
+   "R": 0.9259259259259259,
+   "mAP50": 0.9945373847729599,
+   "mAP50_95": 0.8521808684861754,
+   "mAP50_95 95% CI": "0.810\u20130.892"
+  },
+  "fireextinguisher": {
+   "images": 82.0,
+   "instances": 173.0,
+   "P": 0.994133070943173,
+   "R": 0.9794703602198974,
+   "mAP50": 0.9979097205595381,
+   "mAP50_95": 0.8542351676523362,
+   "mAP50_95 95% CI": "0.831\u20130.877"
+  },
+  "printer": {
+   "images": 8.0,
+   "instances": 8.0,
+   "P": 0.8534913327890273,
+   "R": 1.0,
+   "mAP50": 1.0,
+   "mAP50_95": 0.86493399339934,
+   "mAP50_95 95% CI": "0.803\u20130.939"
+  },
+  "screen": {
+   "images": 9.0,
+   "instances": 10.0,
+   "P": 1.0,
+   "R": 1.0,
+   "mAP50": 1.0,
+   "mAP50_95": 0.8728571428571428,
+   "mAP50_95 95% CI": "0.790\u20130.963"
+  },
+  "trashbin": {
+   "images": 17.0,
+   "instances": 23.0,
+   "P": 1.0,
+   "R": 0.9652891057675447,
+   "mAP50": 1.0,
+   "mAP50_95": 0.7972030513862197,
+   "mAP50_95 95% CI": "0.726\u20130.871"
+  }
+ },
+ "operating_thresholds": {
+  "chair": {
+   "best_conf": 0.38,
+   "F1": 0.942,
+   "P": 0.905,
+   "R": 0.982
+  },
+  "clock": {
+   "best_conf": 0.51,
+   "F1": 0.964,
+   "P": 0.964,
+   "R": 0.964
+  },
+  "exit": {
+   "best_conf": 0.36,
+   "F1": 0.971,
+   "P": 0.98,
+   "R": 0.962
+  },
+  "fireextinguisher": {
+   "best_conf": 0.53,
+   "F1": 0.988,
+   "P": 0.981,
+   "R": 0.994
+  },
+  "printer": {
+   "best_conf": 0.05,
+   "F1": 0.933,
+   "P": 1.0,
+   "R": 0.875
+  },
+  "screen": {
+   "best_conf": 0.91,
+   "F1": 1.0,
+   "P": 1.0,
+   "R": 1.0
+  },
+  "trashbin": {
+   "best_conf": 0.73,
+   "F1": 0.973,
+   "P": 1.0,
+   "R": 0.947
+  }
+ },
+ "speed": {
+  "gpu": "Tesla T4",
+  "imgsz": 960,
+  "fp16": true,
+  "end_to_end_ms_mean": 23.511361216484755,
+  "end_to_end_ms_p95": 25.62202210083342,
+  "fps": 42.53262883387883,
+  "preprocess_ms": 2.286691016737071,
+  "inference_ms": 13.973866308060678,
+  "postprocess_ms": 0.9674283832585692,
+  "params_M": 9.255845,
+  "weights_MB": 18.083032608032227
+ },
+ "annotation_workload": {
+  "frames": 443,
+  "true_boxes": 903,
+  "manual_hours": 2.5459583333333335,
+  "best_conf": 0.55,
+  "additions": 42,
+  "removals": 37,
+  "assisted_hours": 0.11411111111111111,
+  "saving": 0.9551795056434763
+ },
+ "comparison_with_paper": [
+  {
+   "model": "SSD MobileNet (TF)",
+   "mAP@0.5 (%)": 97.73,
+   "FPS": 27.41,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "Faster R-CNN ResNet50 (TF)",
+   "mAP@0.5 (%)": 96.54,
+   "FPS": 11.8,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "Faster R-CNN ResNet101 (TF)",
+   "mAP@0.5 (%)": 95.06,
+   "FPS": 9.69,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "RetinaNet ResNet50",
+   "mAP@0.5 (%)": 96.6,
+   "FPS": 13.0,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "RetinaNet ResNet101",
+   "mAP@0.5 (%)": 95.93,
+   "FPS": 9.64,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "RetinaNet VGG16",
+   "mAP@0.5 (%)": 95.67,
+   "FPS": 9.79,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "RetinaNet VGG19",
+   "mAP@0.5 (%)": 94.57,
+   "FPS": 8.66,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "yolo12s @ 960 (this notebook) \u2013 val",
+   "mAP@0.5 (%)": 96.88,
+   "FPS": 42.53,
+   "split": "stratified 80/10/10",
+   "hardware": "Tesla T4"
+  },
+  {
+   "model": "yolo12s @ 960 (this notebook) \u2013 test",
+   "mAP@0.5 (%)": 99.22,
+   "FPS": 42.53,
+   "split": "stratified 80/10/10",
+   "hardware": "Tesla T4"
+  }
+ ],
+ "val_errors_at_conf_0_25": {
+  "totals": {
+   "TP": 436,
+   "FP": 48,
+   "FN": 6
+  },
+  "fp_types": {
+   "background": 34,
+   "poor localisation": 7,
+   "duplicate": 7
+  },
+  "fp_by_class": {
+   "clock": 3,
+   "chair": 30,
+   "fireextinguisher": 7,
+   "trashbin": 5,
+   "screen": 1,
+   "exit": 2
+  },
+  "misses_by_class": {
+   "trashbin": 1,
+   "fireextinguisher": 1,
+   "exit": 2,
+   "chair": 1,
+   "printer": 1
+  }
+ }
+}

@@ -1,0 +1,10 @@
+model,mAP@0.5 (%),FPS,split,hardware
+SSD MobileNet (TF),97.73,27.41,paper: 80/20 in video order,not stated
+Faster R-CNN ResNet50 (TF),96.54,11.8,paper: 80/20 in video order,not stated
+Faster R-CNN ResNet101 (TF),95.06,9.69,paper: 80/20 in video order,not stated
+RetinaNet ResNet50,96.6,13.0,paper: 80/20 in video order,not stated
+RetinaNet ResNet101,95.93,9.64,paper: 80/20 in video order,not stated
+RetinaNet VGG16,95.67,9.79,paper: 80/20 in video order,not stated
+RetinaNet VGG19,94.57,8.66,paper: 80/20 in video order,not stated
+yolo12s @ 960 (this notebook) – val,96.87953870657046,42.53262883387883,stratified 80/10/10,Tesla T4
+yolo12s @ 960 (this notebook) – test,99.22474405125575,42.53262883387883,stratified 80/10/10,Tesla T4

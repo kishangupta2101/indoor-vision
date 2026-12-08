@@ -1,0 +1,318 @@
+{
+ "task": "TUT Indoor Object Detection, stratified 80/10/10 split (seed 42), all classes in every split",
+ "model": "yolo12s.pt",
+ "imgsz": 960,
+ "epochs_run": 120,
+ "best_epoch": 83,
+ "batch": 8,
+ "oversample": 3,
+ "train_hours_this_session": 1.423434532350964,
+ "gpu": "Tesla T4",
+ "val": {
+  "all (whole set)": {
+   "images": 222.0,
+   "instances": 442.0,
+   "P": 0.9724084602486386,
+   "R": 0.9454107895001699,
+   "mAP50": 0.9657347058206814,
+   "mAP50_95": 0.8312195149837136,
+   "mAP50_95 95% CI": "0.784\u20130.862"
+  },
+  "chair": {
+   "images": 85.0,
+   "instances": 165.0,
+   "P": 0.9606737469493333,
+   "R": 0.8883117768219143,
+   "mAP50": 0.9761245049707519,
+   "mAP50_95": 0.8276183227002207,
+   "mAP50_95 95% CI": "0.783\u20130.870"
+  },
+  "clock": {
+   "images": 28.0,
+   "instances": 28.0,
+   "P": 0.9644669099829478,
+   "R": 0.9695403895054869,
+   "mAP50": 0.9972686923864804,
+   "mAP50_95": 0.8854154408879393,
+   "mAP50_95 95% CI": "0.827\u20130.931"
+  },
+  "exit": {
+   "images": 50.0,
+   "instances": 52.0,
+   "P": 0.980289878003832,
+   "R": 0.9565228636494576,
+   "mAP50": 0.9754784809109714,
+   "mAP50_95": 0.8266192924555987,
+   "mAP50_95 95% CI": "0.777\u20130.873"
+  },
+  "fireextinguisher": {
+   "images": 82.0,
+   "instances": 159.0,
+   "P": 0.9909134533395896,
+   "R": 0.9811320754716981,
+   "mAP50": 0.9993900743577543,
+   "mAP50_95": 0.845807205493616,
+   "mAP50_95 95% CI": "0.822\u20130.869"
+  },
+  "printer": {
+   "images": 8.0,
+   "instances": 8.0,
+   "P": 0.9584612365269348,
+   "R": 0.875,
+   "mAP50": 0.8712871287128713,
+   "mAP50_95": 0.8083168316831684,
+   "mAP50_95 95% CI": "0.586\u20130.957"
+  },
+  "screen": {
+   "images": 10.0,
+   "instances": 11.0,
+   "P": 0.9765457958919169,
+   "R": 1.0,
+   "mAP50": 1.0,
+   "mAP50_95": 0.849363186318632,
+   "mAP50_95 95% CI": "0.716\u20130.955"
+  },
+  "trashbin": {
+   "images": 17.0,
+   "instances": 19.0,
+   "P": 0.9755082010459154,
+   "R": 0.9473684210526315,
+   "mAP50": 0.9405940594059405,
+   "mAP50_95": 0.7753963253468205,
+   "mAP50_95 95% CI": "0.660\u20130.875"
+  }
+ },
+ "test": {
+  "all (whole set)": {
+   "images": 221.0,
+   "instances": 461.0,
+   "P": 0.9636973468219735,
+   "R": 0.970239756987704,
+   "mAP50": 0.9933187972768661,
+   "mAP50_95": 0.854120556080297,
+   "mAP50_95 95% CI": "0.835\u20130.874"
+  },
+  "chair": {
+   "images": 85.0,
+   "instances": 165.0,
+   "P": 0.968180845420889,
+   "R": 0.9220533957703902,
+   "mAP50": 0.9635476212748595,
+   "mAP50_95": 0.845407332171545,
+   "mAP50_95 95% CI": "0.785\u20130.890"
+  },
+  "clock": {
+   "images": 28.0,
+   "instances": 28.0,
+   "P": 0.9582166299143465,
+   "R": 1.0,
+   "mAP50": 0.9986343461932403,
+   "mAP50_95": 0.8893027081969829,
+   "mAP50_95 95% CI": "0.838\u20130.929"
+  },
+  "exit": {
+   "images": 51.0,
+   "instances": 54.0,
+   "P": 0.9881778910444659,
+   "R": 0.9444444444444444,
+   "mAP50": 0.9957367030503589,
+   "mAP50_95": 0.8595044715088968,
+   "mAP50_95 95% CI": "0.810\u20130.907"
+  },
+  "fireextinguisher": {
+   "images": 82.0,
+   "instances": 173.0,
+   "P": 0.9862725755801969,
+   "R": 0.9826589595375722,
+   "mAP50": 0.9992733064592081,
+   "mAP50_95": 0.8518790806489301,
+   "mAP50_95 95% CI": "0.830\u20130.873"
+  },
+  "printer": {
+   "images": 8.0,
+   "instances": 8.0,
+   "P": 0.8651385503677333,
+   "R": 1.0,
+   "mAP50": 1.0,
+   "mAP50_95": 0.8809405940594062,
+   "mAP50_95 95% CI": "0.813\u20130.945"
+  },
+  "screen": {
+   "images": 9.0,
+   "instances": 10.0,
+   "P": 0.9798949354261828,
+   "R": 1.0,
+   "mAP50": 1.0,
+   "mAP50_95": 0.8740381895332391,
+   "mAP50_95 95% CI": "0.811\u20130.945"
+  },
+  "trashbin": {
+   "images": 17.0,
+   "instances": 23.0,
+   "P": 1.0,
+   "R": 0.9425214991615212,
+   "mAP50": 0.9960396039603961,
+   "mAP50_95": 0.7777715164430778,
+   "mAP50_95 95% CI": "0.720\u20130.829"
+  }
+ },
+ "operating_thresholds": {
+  "chair": {
+   "best_conf": 0.41,
+   "F1": 0.922,
+   "P": 0.911,
+   "R": 0.933
+  },
+  "clock": {
+   "best_conf": 0.1,
+   "F1": 0.982,
+   "P": 0.966,
+   "R": 1.0
+  },
+  "exit": {
+   "best_conf": 0.55,
+   "F1": 0.961,
+   "P": 0.98,
+   "R": 0.942
+  },
+  "fireextinguisher": {
+   "best_conf": 0.54,
+   "F1": 0.991,
+   "P": 0.994,
+   "R": 0.987
+  },
+  "printer": {
+   "best_conf": 0.05,
+   "F1": 0.933,
+   "P": 1.0,
+   "R": 0.875
+  },
+  "screen": {
+   "best_conf": 0.51,
+   "F1": 0.957,
+   "P": 0.917,
+   "R": 1.0
+  },
+  "trashbin": {
+   "best_conf": 0.72,
+   "F1": 0.947,
+   "P": 0.947,
+   "R": 0.947
+  }
+ },
+ "speed": {
+  "gpu": "Tesla T4",
+  "imgsz": 960,
+  "fp16": true,
+  "end_to_end_ms_mean": 31.083709150031307,
+  "end_to_end_ms_p95": 40.410268599544,
+  "fps": 32.17119279984618,
+  "preprocess_ms": 3.1010469417348454,
+  "inference_ms": 17.837386333311162,
+  "postprocess_ms": 1.415311425004499,
+  "params_M": 9.255845,
+  "weights_MB": 18.083215713500977
+ },
+ "annotation_workload": {
+  "frames": 443,
+  "true_boxes": 903,
+  "manual_hours": 2.5459583333333335,
+  "best_conf": 0.55,
+  "additions": 42,
+  "removals": 39,
+  "assisted_hours": 0.11699999999999999,
+  "saving": 0.9540448095838175
+ },
+ "comparison_with_paper": [
+  {
+   "model": "SSD MobileNet (TF)",
+   "mAP@0.5 (%)": 97.73,
+   "FPS": 27.41,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "Faster R-CNN ResNet50 (TF)",
+   "mAP@0.5 (%)": 96.54,
+   "FPS": 11.8,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "Faster R-CNN ResNet101 (TF)",
+   "mAP@0.5 (%)": 95.06,
+   "FPS": 9.69,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "RetinaNet ResNet50",
+   "mAP@0.5 (%)": 96.6,
+   "FPS": 13.0,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "RetinaNet ResNet101",
+   "mAP@0.5 (%)": 95.93,
+   "FPS": 9.64,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "RetinaNet VGG16",
+   "mAP@0.5 (%)": 95.67,
+   "FPS": 9.79,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "RetinaNet VGG19",
+   "mAP@0.5 (%)": 94.57,
+   "FPS": 8.66,
+   "split": "paper: 80/20 in video order",
+   "hardware": "not stated"
+  },
+  {
+   "model": "yolo12s @ 960 (this notebook) \u2013 val",
+   "mAP@0.5 (%)": 96.57,
+   "FPS": 32.17,
+   "split": "stratified 80/10/10",
+   "hardware": "Tesla T4"
+  },
+  {
+   "model": "yolo12s @ 960 (this notebook) \u2013 test",
+   "mAP@0.5 (%)": 99.33,
+   "FPS": 32.17,
+   "split": "stratified 80/10/10",
+   "hardware": "Tesla T4"
+  }
+ ],
+ "val_errors_at_conf_0_25": {
+  "totals": {
+   "TP": 435,
+   "FP": 58,
+   "FN": 7
+  },
+  "fp_types": {
+   "poor localisation": 9,
+   "background": 41,
+   "duplicate": 8
+  },
+  "fp_by_class": {
+   "trashbin": 7,
+   "chair": 37,
+   "exit": 4,
+   "screen": 3,
+   "fireextinguisher": 6,
+   "clock": 1
+  },
+  "misses_by_class": {
+   "trashbin": 1,
+   "chair": 2,
+   "fireextinguisher": 1,
+   "exit": 2,
+   "printer": 1
+  }
+ }
+}

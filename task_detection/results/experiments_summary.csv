@@ -1,0 +1,13 @@
+exp,split,model,imgsz,oversample,aug,labels,val50,val,test50,test,ms,hours,batch
+P3_aug,sequence,yolo12s,640,1,blur_view,original,0.695,0.492,0.778,0.55,25.245,0.337,64
+P3a_proxy_baseline,sequence,yolo12s,640,1,default,original,0.704,0.47,0.79,0.566,25.371,0.292,64
+P4_oversample,sequence,yolo12s,640,3,default,original,0.693,0.508,0.812,0.596,25.231,0.486,64
+P5_combined,sequence,yolo12s,640,3,blur_view,audited,0.765,0.503,0.757,0.556,24.464,0.407,64
+P6_size_m,sequence,yolo12m,960,1,default,original,0.682,0.504,0.771,0.56,60.707,2.316,12
+P6_size_n,sequence,yolo12n,960,1,default,original,0.728,0.545,0.799,0.594,26.939,0.752,32
+P6_size_s,sequence,yolo12s,960,1,default,original,0.684,0.517,0.807,0.586,30.902,1.259,16
+P7_final_random,random,yolo12l,960,3,default,original,0.984,0.831,0.991,0.848,81.794,5.988,6
+P7_final_random_n,random,yolo12n,960,3,default,original,0.97,0.83,0.991,0.839,23.779,1.063,32
+P8_n_oversample,sequence,yolo12n,960,3,default,original,0.649,0.469,0.824,0.599,28.252,0.641,32
+P8_s_oversample,sequence,yolo12s,960,3,default,original,0.705,0.5,0.849,0.611,30.918,0.929,16
+P1_seq_baseline,sequence,yolo12l,960,1,default,original,0.67,0.48,0.798,0.597,110.001,4.339,6
